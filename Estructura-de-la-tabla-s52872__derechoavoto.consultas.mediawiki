@@ -1,0 +1,15 @@
+{|
+!Columna!!Formato!!Descripción
+|-
+|id||int(13) autoincremental||Número de identificación para la consulta realizada
+|-
+|usuario||varchar(100)||Usuario que se consultó (no el usuario que hizo la consulta, pues esto ni siquiera se guarda, sino el usuario del cual se quería saber si tenía o no derecho a voto)
+|-
+|timestamp||int(13)||Fecha y hora en el que se hizo la consulta
+|-
+|registered||boolean||0 si el usuario no se registró, 1 si el usuario se registró.
+|-
+|registeredtimestamp||int(13)||Fecha y hora en el que el usuario se registró. Es nulo si ''registered'' es 0.
+|-
+|
+|}
